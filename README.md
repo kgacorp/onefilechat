@@ -16,6 +16,14 @@ Open the page, pick a name, pick a room. That's it. Share the room link with som
 
 Chat history lives in your browser's localStorage. When a new peer joins, existing peers sync their history automatically, so nobody misses what was said (except files, which are not stored).
 
+## Good Use Cases
+
+- Quick throwaway chat rooms for a meeting, event, or game session
+- Sharing files between your own devices without signing into anything
+- A private conversation with someone you trust, using a hard-to-guess room name
+- Teaching or learning - the entire app is 300 lines, easy to read and modify
+- Self-hosting your own chat with zero infrastructure - just fork and deploy
+
 ## Tech Stack
 
 All loaded from CDN, zero install:
