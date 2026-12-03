@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>Chat</title>
+<title>One File Chat</title>
+<meta name="description" content="A fully functional peer-to-peer chat in a single HTML file. No server, no build step, no install.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css/github-markdown-light.min.css">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -15,7 +16,6 @@
   #chat { display: none; flex-direction: column; flex: 1; min-height: 0; }
   #topbar { display: flex; justify-content: space-between; align-items: center; padding: 8px 10px; border-bottom: 1px solid #eee; font-size: 12px; color: #999; }
   #room-label { font-size: 18px; font-weight: bold; color: #222; }
-  #logout { font-size: 12px; background: none; border: none; color: #999; cursor: pointer; }
   #status { cursor: default; position: relative; }
   #status-popup { display: none; position: absolute; top: 100%; left: 0; background: #fff; border: 1px solid #ddd; border-radius: 4px; padding: 6px 10px; font-size: 13px; color: #222; white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,0.1); z-index: 10; }
   #status:hover #status-popup { display: block; }
@@ -52,7 +52,7 @@
   <div id="topbar">
     <span id="status"><span id="status-text">Connecting...</span><div id="status-popup"></div></span>
     <span id="room-label"></span>
-    <button id="logout" onclick="localStorage.removeItem('chat_name');location.reload()">logout</button>
+    <a href="#" style="font-size:12px;color:#999" onclick="localStorage.removeItem('chat_name');location.reload()">logout</a>
   </div>
   <div id="messages"></div>
   <div id="bar">
@@ -61,7 +61,7 @@
     <button id="send">Send</button>
   </div>
 </div>
-<div class="footer"><a href="https://github.com/kgacorp/onefilechat" target="_blank">Source</a> | <a href="https://raw.githubusercontent.com/kgacorp/onefilechat/refs/heads/main/README.md" target="_blank">Disclaimer</a> | A product of <a href="https://kgacorp.com/" target="_blank">KGA</a></div>
+<div class="footer"><a href="https://github.com/kgacorp/onefilechat" target="_blank">Github</a> | <a href="https://raw.githubusercontent.com/kgacorp/onefilechat/refs/heads/main/README.md" target="_blank">Disclaimer</a> | A product of <a href="https://kgacorp.com/" target="_blank">KGA</a></div>
 <script>document.addEventListener('gesturestart', e => e.preventDefault());
 document.addEventListener('touchmove', e => { if (e.touches.length > 1) e.preventDefault(); }, { passive: false });</script>
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
